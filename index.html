@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Paradise of Rumors · 소문의 낙원 AKMU Pop-up Store</title>
+  <!-- 폰트·jQuery는 발표장 네트워크와 상관없이 뜨도록 로컬 파일 사용 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 포스터 화면: 맥북 프로 13인치 기본 해상도(1440×900) 기준 디자인 -->
+  <!-- 배경 종이는 창 전체를 덮음 (창 비율이 16:10이 아니어도 양옆이 비어 보이지 않게) -->
+  <div class="paper paper-a"></div>
+  <div class="paper paper-b"></div>
+
+  <main class="poster">
+
+    <!-- 위 가운데: 부제 + 제목 -->
+    <p class="subtitle">AKMU Pop-up Store</p>
+    <h1 class="title">Paradise of&nbsp;&nbsp;Rumors</h1>
+
+    <!-- 왼쪽: 일시 (책이 열리면 작아짐) -->
+    <section class="side side-left">
+      <p class="side-big">Jan. 08 <small>to</small> 31</p>
+      <p class="side-mono">Date | 2027.01.08 FRI – 01.31 SUN</p>
+      <p class="side-mono">Time | 11:00 – 20:00 (Last entry 19:30)</p>
+      <p class="side-ko">매주 월요일 휴무</p>
+    </section>
+
+    <!-- 오른쪽: 장소 · 입장 (책이 열리면 작아짐) -->
+    <section class="side side-right">
+      <p class="side-big">Seongsu, Seoul</p>
+      <div class="side-lines">
+        <p>Place | 서울 성동구 성수동, 낙원창고 1F</p>
+        <p>Admission | ₩5,000 per person</p>
+        <p class="side-ko">사전 예약 · 현장 대기 입장</p>
+      </div>
+    </section>
+
+    <!-- 가운데: 동화책 (클릭 → 펼침/넘김, 이탈 → 닫힘) -->
+    <div class="book-zone">
+      <div class="book" data-page="0">
+
+        <!-- leaf 0: 앞표지 / 1쪽 -->
+        <div class="leaf">
+          <div class="face front cover">
+            <div class="cover-art">
+              <div class="cover-painting"><img src="assets/img/cover-painting-crop.jpg" alt=""></div>
+              <span class="cover-label joy">Joy</span>
+              <span class="cover-label sadness">Sadness</span>
+              <span class="cover-label heart">Beautiful Heart</span>
+              <span class="cover-title">소문의 낙원</span>
+            </div>
+          </div>
+          <div class="face back page page-left">
+            <img class="photo" src="assets/img/pages/p1.jpg" alt="" style="left:-369.375px; top:0; width:859.688px; height:480.469px;">
+            <p class="story story-1">한 나그네가 있었어요.<br>
+              그는 사랑을 찾아 길을 나섰지만,<br>
+              어디서 잃어버렸는지도 모른 채 오래 걷기만 했지요.<br>
+              신발 밑창은 닳고 기침은 깊어졌는데, 곁에는 아무도 없었어요.<br><br>
+              어른이 된다는 건 아파도 아프다고 말할 사람이 없다는 뜻이라는 걸,<br>
+              나그네는 그즈음에야 알았답니다.</p>
+          </div>
+        </div>
+
+        <!-- leaf 1: 2쪽 / 3쪽 -->
+        <div class="leaf">
+          <div class="face front page page-right">
+            <img class="photo" src="assets/img/pages/p2.jpg" alt="" style="left:-234.375px; top:-0.469px; width:857.344px; height:480.469px;">
+          </div>
+          <div class="face back page page-left">
+            <img class="photo" src="assets/img/pages/p3.jpg" alt="" style="left:-180px; top:0; width:857.344px; height:480px;">
+          </div>
+        </div>
+
+        <!-- leaf 2: 4쪽 / 5쪽 -->
+        <div class="leaf">
+          <div class="face front page page-right">
+            <img class="photo" src="assets/img/pages/p4-night.jpg" alt="" style="left:-466px; top:-89px; width:1011px; height:568.4px;">
+          </div>
+          <div class="face back page page-left">
+            <img class="photo" src="assets/img/pages/p3.jpg" alt="" style="left:-180px; top:0; width:857.344px; height:480px;">
+          </div>
+        </div>
+
+        <!-- leaf 3: 6쪽 / 뒤표지 -->
+        <div class="leaf">
+          <div class="face front page page-right">
+            <img class="photo" src="assets/img/pages/p1.jpg" alt="" style="left:-369.375px; top:0; width:859.688px; height:480.469px;">
+            <img class="photo" src="assets/img/pages/p6-group-a.jpg" alt="" style="left:-14px; top:240px; width:387px; height:217.6px;">
+            <img class="photo" src="assets/img/pages/p6-group-b.jpg" alt="" style="left:-1px; top:33px; width:361px; height:202px;">
+          </div>
+          <div class="face back cover back-cover">
+            <span class="back-mark">소문의 낙원</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <p class="hint"><span>click to open</span></p>
+
+    <!-- 아래: 주최 · 후원 · 문의 -->
+    <footer class="credits">
+      <p class="credit credit-left">Organized by Rumored Paradise Project<br>Hosted by Traveler's Bookshop Studio</p>
+      <p class="credit credit-center"><span class="madi">Supported by </span>영감의 샘터</p>
+      <p class="credit credit-right">Contact. Instagram<br>@chartlabel_official</p>
+    </footer>
+  </main>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
